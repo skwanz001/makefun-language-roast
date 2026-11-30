@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Catatan: prompt di atas adalah kata-kata user (himawan) untuk entry bounty make.fun "One-Line Language Roast" (slug: u-kiencx-one-line-language-roast-2f3f1500, $2, tanpa entry fee, program/v1). Entry ini dibangun dengan skill brainstorming (angle roast), make_fun_submission_preflight (preflight sebelum submit), dan verify_counts_before_reporting (verifikasi jumlah karakter). Roast yang ditulis main.py: Python makes you type self 400 times a day, like the language keeps checking you still believe in yourself. (107 karakter, satu baris, satu kalimat.)
